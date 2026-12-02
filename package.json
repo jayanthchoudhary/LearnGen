@@ -1,0 +1,25 @@
+{
+  "name": "learngen",
+  "version": "1.0.0",
+  "description": "LearnGen: AI-Powered Adaptive Learning Platform with RAG, Knowledge Tracing, and Automated Interventions",
+  "scripts": {
+    "dev:backend": "powershell -Command \".\\venv\\Scripts\\uvicorn backend.app.main:app --reload --port 8000\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "powershell -Command \".\\venv\\Scripts\\python backend/seed.py\"",
+    "test": "powershell -Command \".\\venv\\Scripts\\pytest backend/tests -v\"",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "adaptive-learning",
+    "ai-tutor",
+    "rag",
+    "fastapi",
+    "react",
+    "chromadb",
+    "langchain",
+    "education"
+  ],
+  "author": "LearnGen Team",
+  "license": "MIT"
+}
+
